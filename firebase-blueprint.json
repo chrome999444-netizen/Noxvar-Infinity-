@@ -1,0 +1,226 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public directory profile for discovering users for chat and calls without exposing PII.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["public"] },
+        "online": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "visibility", "online", "createdAt", "updatedAt"]
+    },
+    "Video": {
+      "title": "Video",
+      "description": "An uploaded and automatically optimized video entry with metadata, thumbnail preview, optimization metrics, and engagement counters.",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "localFileName": { "type": "string" },
+        "thumbnailBase64": { "type": "string" },
+        "durationMs": { "type": "integer" },
+        "originalSizeBytes": { "type": "integer" },
+        "optimizedSizeBytes": { "type": "integer" },
+        "resolution": { "type": "string" },
+        "codec": { "type": "string" },
+        "optimizationPreset": { "type": "string" },
+        "likeCount": { "type": "integer" },
+        "dislikeCount": { "type": "integer" },
+        "commentCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "authorId", "authorName", "title", "category", "visibility",
+        "localFileName", "durationMs", "originalSizeBytes", "optimizedSizeBytes",
+        "resolution", "codec", "optimizationPreset",
+        "likeCount", "dislikeCount", "commentCount", "createdAt", "updatedAt"
+      ]
+    },
+    "VideoReaction": {
+      "title": "VideoReaction",
+      "description": "A viewer's like or dislike reaction on a video, keyed by userId.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "type": { "type": "string", "enum": ["like", "dislike"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "type", "createdAt", "updatedAt"]
+    },
+    "VideoComment": {
+      "title": "VideoComment",
+      "description": "A viewer comment posted beneath a video.",
+      "type": "object",
+      "properties": {
+        "videoId": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "text": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["public"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["videoId", "authorId", "authorName", "text", "visibility", "createdAt", "updatedAt"]
+    },
+    "ChatThread": {
+      "title": "ChatThread",
+      "description": "1-on-1 chat conversation between two authenticated users.",
+      "type": "object",
+      "properties": {
+        "participantIds": { "type": "array" },
+        "participantNames": { "type": "object" },
+        "lastMessage": { "type": "string" },
+        "lastSenderId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["participantIds", "participantNames", "lastMessage", "lastSenderId", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Message inside a 1-on-1 chat thread, optionally attaching a video.",
+      "type": "object",
+      "properties": {
+        "chatId": { "type": "string" },
+        "participantIds": { "type": "array" },
+        "senderId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "text": { "type": "string" },
+        "attachedVideoTitle": { "type": "string" },
+        "attachedLocalFileName": { "type": "string" },
+        "attachedThumbBase64": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["chatId", "participantIds", "senderId", "senderName", "text", "createdAt", "updatedAt"]
+    },
+    "CallSession": {
+      "title": "CallSession",
+      "description": "Real-time audio or video call signaling session between two users.",
+      "type": "object",
+      "properties": {
+        "callerId": { "type": "string" },
+        "callerName": { "type": "string" },
+        "calleeId": { "type": "string" },
+        "calleeName": { "type": "string" },
+        "participantIds": { "type": "array" },
+        "callType": { "type": "string", "enum": ["audio", "video"] },
+        "status": { "type": "string", "enum": ["ringing", "connected", "ended", "declined"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["callerId", "callerName", "calleeId", "calleeName", "participantIds", "callType", "status", "createdAt", "updatedAt"]
+    },
+    "AdRequest": {
+      "title": "AdRequest",
+      "description": "Advertisement submission with optional processed video sent to the owner for approval.",
+      "type": "object",
+      "properties": {
+        "advertiserId": { "type": "string" },
+        "advertiserName": { "type": "string" },
+        "brandName": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "contactNote": { "type": "string" },
+        "budgetNote": { "type": "string" },
+        "videoTitle": { "type": "string" },
+        "localFileName": { "type": "string" },
+        "thumbnailBase64": { "type": "string" },
+        "durationMs": { "type": "integer" },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "visibility": { "type": "string", "enum": ["public"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["advertiserId", "advertiserName", "brandName", "title", "description", "contactNote", "status", "visibility", "durationMs", "createdAt", "updatedAt"]
+    },
+    "AdChatThread": {
+      "title": "AdChatThread",
+      "description": "Direct ad inquiry thread between an advertiser and the admin owner.",
+      "type": "object",
+      "properties": {
+        "advertiserId": { "type": "string" },
+        "advertiserName": { "type": "string" },
+        "adTitle": { "type": "string" },
+        "lastMessage": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["public"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["advertiserId", "advertiserName", "adTitle", "lastMessage", "visibility", "createdAt", "updatedAt"]
+    },
+    "AdChatMessage": {
+      "title": "AdChatMessage",
+      "description": "Message inside an ad inquiry thread, optionally carrying an ad video attachment.",
+      "type": "object",
+      "properties": {
+        "threadId": { "type": "string" },
+        "advertiserId": { "type": "string" },
+        "senderId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "fromAdmin": { "type": "boolean" },
+        "text": { "type": "string" },
+        "videoTitle": { "type": "string" },
+        "localFileName": { "type": "string" },
+        "thumbnailBase64": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["public"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["threadId", "advertiserId", "senderId", "senderName", "fromAdmin", "text", "visibility", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Public directory profiles for chat and calls."
+    },
+    "/videos/{videoId}": {
+      "schema": { "$ref": "#/entities/Video" },
+      "description": "Community-uploaded and optimized videos."
+    },
+    "/videos/{videoId}/reactions/{userId}": {
+      "schema": { "$ref": "#/entities/VideoReaction" },
+      "description": "Per-user like/dislike reactions."
+    },
+    "/videos/{videoId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/VideoComment" },
+      "description": "Viewer comments on a video."
+    },
+    "/chats/{chatId}": {
+      "schema": { "$ref": "#/entities/ChatThread" },
+      "description": "1-on-1 chat threads."
+    },
+    "/chats/{chatId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Messages inside 1-on-1 chat threads."
+    },
+    "/calls/{callId}": {
+      "schema": { "$ref": "#/entities/CallSession" },
+      "description": "Real-time audio and video call signaling."
+    },
+    "/ad_requests/{adId}": {
+      "schema": { "$ref": "#/entities/AdRequest" },
+      "description": "Advertisement submissions and approved ads."
+    },
+    "/ad_chats/{threadId}": {
+      "schema": { "$ref": "#/entities/AdChatThread" },
+      "description": "Ad inquiry conversations between advertisers and owner."
+    },
+    "/ad_chats/{threadId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/AdChatMessage" },
+      "description": "Messages inside ad inquiry conversations."
+    }
+  }
+}

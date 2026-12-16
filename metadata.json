@@ -1,0 +1,6 @@
+{
+  "name": "ভিডিওহাব",
+  "description": "যেকোনো ভিডিও আপলোড, স্বয়ংক্রিয় প্রসেসিং ও অপ্টিমাইজেশন এবং লাইক, ডিসলাইক ও কমেন্ট করার ইন্টারঅ্যাক্টিভ ভিডিও প্ল্যাটফর্ম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

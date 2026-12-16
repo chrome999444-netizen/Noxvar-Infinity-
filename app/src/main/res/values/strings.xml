@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">ভিডিওহাব</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_headline">ভিডিও, চ্যাট, কল ও বিজ্ঞাপন — সব এক প্ল্যাটফর্মে</string>
+    <string name="auth_subtitle">জিমেইল অথবা ফোন নম্বর দিয়ে সাইন ইন করুন; যেকোনো ভিডিও আপলোড ও অপ্টিমাইজ করুন, লাইক-ডিসলাইক ও কমেন্ট করুন, চ্যাট ও অডিও-ভিডিও কল করুন।</string>
+    <string name="auth_feature_optimize">স্মার্ট ভিডিও প্রসেসিং ও অটো-অপ্টিমাইজেশন</string>
+    <string name="auth_feature_engage">চ্যাট, অডিও-ভিডিও কল ও ডিসপ্লে (PiP) মোড</string>
+    <string name="auth_tab_gmail">জিমেইল (Google)</string>
+    <string name="auth_tab_phone">ফোন নম্বর</string>
+    <string name="auth_sign_in_google">Google / Gmail দিয়ে সাইন ইন করুন</string>
+    <string name="auth_signing_in">সাইন ইন হচ্ছে…</string>
+    <string name="auth_phone_label">ফোন নম্বর (কান্ট্রি কোডসহ)</string>
+    <string name="auth_phone_hint">+8801XXXXXXXXX</string>
+    <string name="auth_send_otp">OTP কোড পাঠান</string>
+    <string name="auth_otp_label">৬-সংখ্যার OTP কোড</string>
+    <string name="auth_verify_otp">যাচাই ও লগইন করুন</string>
+    <string name="auth_change_phone">নম্বর পরিবর্তন করুন</string>
+
+    <!-- Navigation & Top Bar -->
+    <string name="nav_videos">ভিডিও</string>
+    <string name="nav_chat">চ্যাট ও কল</string>
+    <string name="nav_ads">অ্যাডস</string>
+    <string name="customize_admin_title">কাস্টমাইজ</string>
+
+    <!-- Home / Feed Screen -->
+    <string name="feed_search_hint">ভিডিও শিরোনাম বা নির্মাতা খুঁজুন…</string>
+    <string name="feed_upload_cta">ভিডিও আপলোড</string>
+    <string name="feed_all_videos">সকল ভিডিও</string>
+    <string name="feed_my_videos">আমার ভিডিও</string>
+    <string name="feed_empty_title">এখনো কোনো ভিডিও আপলোড হয়নি</string>
+    <string name="feed_empty_subtitle">প্রথম ভিডিওটি আপলোড করে যাত্রা শুরু করুন! সিস্টেম স্বয়ংক্রিয়ভাবে ভিডিও প্রসেস ও অপ্টিমাইজ করবে।</string>
+    <string name="feed_filtered_empty">এই ফিল্টারে কোনো ভিডিও পাওয়া যায়নি।</string>
+    <string name="sign_out">সাইন আউট</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+
+    <!-- Categories -->
+    <string name="cat_all">সব</string>
+    <string name="cat_vlog">ব্লগ</string>
+    <string name="cat_education">শিক্ষামূলক</string>
+    <string name="cat_entertainment">বিনোদন</string>
+    <string name="cat_tech">প্রযুক্তি</string>
+    <string name="cat_music">সঙ্গীত</string>
+    <string name="cat_gaming">গেমিং</string>
+    <string name="cat_shorts">শর্টস</string>
+    <string name="cat_other">অন্যান্য</string>
+
+    <!-- Upload & Optimizer Screen -->
+    <string name="upload_screen_title">ভিডিও আপলোড ও অপ্টিমাইজার</string>
+    <string name="upload_pick_gallery">গ্যালারি থেকে ভিডিও বাছুন</string>
+    <string name="upload_pick_any_file">যেকোনো ভিডিও ফাইল (MP4, MKV, MOV…)</string>
+    <string name="upload_change_video">অন্য ভিডিও বাছুন</string>
+    <string name="upload_title_label">ভিডিওর শিরোনাম *</string>
+    <string name="upload_title_hint">আকর্ষণীয় একটি শিরোনাম লিখুন</string>
+    <string name="upload_desc_label">বিবরণ (ঐচ্ছিক)</string>
+    <string name="upload_desc_hint">ভিডিও সম্পর্কে বিস্তারিত লিখুন…</string>
+    <string name="upload_category_label">ভিডিওর ধরন নির্বাচন করুন</string>
+    <string name="upload_preset_label">অটো-অপ্টিমাইজেশন প্রিসেট</string>
+    <string name="upload_start_button">প্রসেস ও আপলোড করুন</string>
+    <string name="upload_cancel_button">প্রসেসিং বাতিল</string>
+    <string name="upload_stage_analyzing">ভিডিও মেটাডাটা বিশ্লেষণ হচ্ছে…</string>
+    <string name="upload_stage_optimizing">স্বয়ংক্রিয় প্রসেসিং ও অপ্টিমাইজেশন চলছে…</string>
+    <string name="upload_stage_thumbnail">থাম্বনেইল প্রিভিউ তৈরি হচ্ছে…</string>
+    <string name="upload_stage_publishing">ফিডে প্রকাশ করা হচ্ছে…</string>
+    <string name="upload_success_message">ভিডিও সফলভাবে অপ্টিমাইজ ও আপলোড হয়েছে!</string>
+
+    <!-- Video Detail, Player, Display Mode & Engagement -->
+    <string name="detail_back">ফিরে যান</string>
+    <string name="detail_display_pip">ডিসপ্লে মোড (PiP)</string>
+    <string name="detail_like">লাইক</string>
+    <string name="detail_dislike">ডিসলাইক</string>
+    <string name="detail_comments_header">দর্শক মতামত (%1$d)</string>
+    <string name="detail_comment_hint">আপনার মতামত লিখুন…</string>
+    <string name="detail_comment_send">কমেন্ট পাঠান</string>
+    <string name="detail_no_comments">এখনো কোনো কমেন্ট নেই। প্রথম মতামত দিন!</string>
+    <string name="detail_optimization_title">অটো-অপ্টিমাইজেশন রিপোর্ট</string>
+    <string name="detail_local_unavailable">এই ভিডিওটি অন্য ডিভাইস থেকে আপলোড করা হয়েছে। নিচে লাইক, ডিসলাইক ও কমেন্ট করতে পারবেন।</string>
+    <string name="detail_delete_video">ভিডিও মুছুন</string>
+    <string name="detail_delete_confirm_title">ভিডিওটি মুছে ফেলবেন?</string>
+    <string name="detail_delete_confirm_body">ভিডিওটি মুছে ফেললে এর সব লাইক ও কমেন্ট ফিড থেকে সরে যাবে।</string>
+    <string name="confirm_delete">মুছে ফেলুন</string>
+    <string name="cancel">বাতিল</string>
+
+    <!-- Chat & Call -->
+    <string name="chat_people_header">ব্যবহারকারী ও চ্যাট</string>
+    <string name="chat_no_users">অন্য কোনো ব্যবহারকারী এখনো যোগ দেয়নি।</string>
+    <string name="chat_message_hint">মেসেজ লিখুন…</string>
+    <string name="chat_send_video">ভিডিও পাঠান</string>
+    <string name="call_audio">অডিও কল</string>
+    <string name="call_video">ভিডিও কল</string>
+    <string name="call_accept">রিসিভ করুন</string>
+    <string name="call_decline">কেটে দিন</string>
+    <string name="call_end">কল শেষ করুন</string>
+
+    <!-- Ads & Customize Admin -->
+    <string name="ads_title">বিজ্ঞাপন ও অ্যাডস পোর্টাল</string>
+    <string name="ads_submit_cta">বিজ্ঞাপন দিন</string>
+    <string name="ads_contact_owner">অ্যাডমিন চ্যাটে যোগাযোগ</string>
+    <string name="ads_empty">এখনো কোনো অনুমোদিত বিজ্ঞাপন নেই।</string>
+    <string name="admin_password_title">কাস্টমাইজ অ্যাক্সেস পাসওয়ার্ড</string>
+    <string name="admin_password_hint">পাসওয়ার্ড লিখুন</string>
+    <string name="admin_unlock">প্রবেশ করুন</string>
+</resources>
